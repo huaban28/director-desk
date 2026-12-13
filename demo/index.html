@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Director Desk 导演台 — free storyboard preview</title>
+<style>
+body{background:#0d0f14;color:#eee;font-family:system-ui,sans-serif;margin:0;padding:20px}
+h1{font-size:20px} .stage{max-width:420px;margin:auto}
+.screen{aspect-ratio:9/16;background:linear-gradient(160deg,#2b3a55,#7a4a3a);border-radius:14px;
+display:flex;flex-direction:column;justify-content:space-between;padding:18px;overflow:hidden}
+.visual{font-size:17px;line-height:1.6;transition:transform 5s linear}
+.playing .visual{transform:scale(1.12) translateY(-8px)}
+.sub{font-size:22px;font-weight:700;text-align:center;text-shadow:0 2px 8px #000}
+.bar{height:6px;background:#333;border-radius:3px;margin:12px 0}
+.fill{height:100%;background:#f0b35e;width:0;border-radius:3px;transition:width .3s}
+button{background:#f0b35e;border:0;padding:10px 18px;border-radius:8px;font-size:16px;cursor:pointer}
+.card{background:#171b24;border-radius:10px;padding:12px;margin:10px 0;font-size:14px}
+.cost{color:#f0b35e;font-weight:700}
+</style></head><body><div class="stage">
+<h1>🎬 Director Desk 导演台</h1>
+<p>Free low-res walkthrough — ¥0 generation. 免费走通，先看故事讲没讲清。</p>
+<div class="screen" id="screen"><div class="visual" id="visual"></div>
+<div class="sub" id="sub"></div></div>
+<div class="bar"><div class="fill" id="fill"></div></div>
+<button id="play">▶ 走通预览</button>
+<span id="meta"></span>
+<div id="cards"></div>
+<p class="cost" id="cost"></p>
+</div><script>
+const shots=[
+{v:"特写：双人份冰美式，只有一根吸管；她每年同一天坐同一位置",s:"她每年只点一杯双人份，却只有一根吸管",d:10},
+{v:"老板好奇发问，她微笑不答；墙上是历年的照片",s:"老板问了三年，她从不回答",d:10},
+{v:"闪回17岁：少年把双人份推给她，两根吸管",s:"17岁那年，他说以后每年这天见",d:10},
+{v:"门开，男人带女儿进来；她愣住",s:"今年，他来了——带着女儿",d:10},
+{v:"反转：她把第二杯分给邻桌独坐的老人",s:"原来双人份，从不是等他，是分给孤单的人",d:10},
+{v:"她扔掉未寄出的纸条，走出店门，阳光",s:"换作你，会等，还是放下？",d:10}];
+let i=0,timer=null;
+const $=id=>document.getElementById(id);
+function show(n){i=n;$("visual").textContent="镜"+(n+1)+"："+shots[n].v;
+$("sub").textContent=shots[n].s;$("fill").style.width=((n+1)/shots.length*100)+"%";
+$("meta").textContent=" "+(n+1)+"/"+shots.length;}
+$("cards").innerHTML=shots.map((x,n)=>`<div class="card"><b>镜${n+1}</b> ${x.d}s<br>${x.v}<br>字幕：${x.s}</div>`).join("");
+const secs=shots.reduce((a,x)=>a+x.d,0);
+$("cost").textContent=`估算：${secs}s × ¥0.6 (720P) = ¥${(secs*0.6).toFixed(0)} · 预览成本 ¥0`;
+show(0);
+$("play").onclick=()=>{if(timer){clearInterval(timer);timer=null;$("screen").classList.remove("playing");$("play").textContent="▶ 走通预览";return;}
+show(0);$("screen").classList.add("playing");$("play").textContent="⏸ 暂停";
+timer=setInterval(()=>{if(i+1>=shots.length){clearInterval(timer);timer=null;$("play").textContent="▶ 再走一遍";return;}show(i+1);},2500);};
+</script></body></html>
