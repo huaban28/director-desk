@@ -29,6 +29,7 @@ the full record.
 - `docs/workflow.md` — the 5-step workflow / 五步流程
 - `docs/generation-log-format.md` — append-only log format
 - `docs/cost-estimator.md` — per-second pricing model + table
+- `docs/realism.md` — per-shot realism checklist and cheapest-first fixes
 - `templates/prompt-pack.md` — copy-paste prompt pack per shot
 - `templates/shotlist.md` — shot list template
 - `samples/bingmeishi/` — sample project 《她每年来这家店，只点一杯双人份冰美式》, 6 shots
@@ -41,6 +42,26 @@ open demo/index.html   # or just double-click it
 
 Edit the shot data in the demo, press ▶, watch the free walkthrough.
 When the story reads clearly muted, estimate cost, then generate for real.
+
+## Update — Dec 13, 2026: storyboard checklist gate
+
+Paid generation now has a hard gate. The storyboard must pass every box
+below in the free walkthrough before any shot is sent to a paid model.
+One unchecked box means fix the storyboard, not the prompt.
+
+- [ ] The story fits in one sentence, with one clear emotional question.
+- [ ] 6–18 shots, one clear point per shot, no shot doing two jobs.
+- [ ] The free preview reads clearly muted, start to finish, with no gaps.
+- [ ] At least 4 of 5 first-time viewers can name the question the film asks.
+- [ ] Subtitles are legible at phone size and never cover faces or key action.
+- [ ] Character and location references are locked and reused for every shot.
+- [ ] Every shot still passes the realism checklist in [docs/realism.md](docs/realism.md).
+- [ ] Cost is estimated per shot and in total, and the total is approved before submit.
+
+If a box fails, the fix stays in the free stage: rewrite, restage, or cut
+the shot. Only a storyboard that passes the whole gate earns paid
+seconds. Log the gate result with the generation log, including any box
+that was waived and why.
 
 ## 中文说明
 
