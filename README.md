@@ -73,3 +73,5 @@ saying which kit you'd want; that counts as the signal.
 
 ## Update Dec 13 2026
 Storyboard images per shot, character sheets, pre-generation checklist gate (13 items, red block), 12 beats + 3 hero moments, realism checklist.
+
+- `ledger/` — free loss ledger: points per segment kept/discarded, cost per usable second, 540-point case / 损耗账本
