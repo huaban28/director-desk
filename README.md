@@ -29,7 +29,6 @@ the full record.
 - `docs/workflow.md` — the 5-step workflow / 五步流程
 - `docs/generation-log-format.md` — append-only log format
 - `docs/cost-estimator.md` — per-second pricing model + table
-- `docs/realism.md` — per-shot realism checklist and cheapest-first fixes
 - `templates/prompt-pack.md` — copy-paste prompt pack per shot
 - `templates/shotlist.md` — shot list template
 - `samples/bingmeishi/` — sample project 《她每年来这家店，只点一杯双人份冰美式》, 6 shots
@@ -43,26 +42,6 @@ open demo/index.html   # or just double-click it
 Edit the shot data in the demo, press ▶, watch the free walkthrough.
 When the story reads clearly muted, estimate cost, then generate for real.
 
-## Update — Dec 13, 2026: storyboard checklist gate
-
-Paid generation now has a hard gate. The storyboard must pass every box
-below in the free walkthrough before any shot is sent to a paid model.
-One unchecked box means fix the storyboard, not the prompt.
-
-- [ ] The story fits in one sentence, with one clear emotional question.
-- [ ] 6–18 shots, one clear point per shot, no shot doing two jobs.
-- [ ] The free preview reads clearly muted, start to finish, with no gaps.
-- [ ] At least 4 of 5 first-time viewers can name the question the film asks.
-- [ ] Subtitles are legible at phone size and never cover faces or key action.
-- [ ] Character and location references are locked and reused for every shot.
-- [ ] Every shot still passes the realism checklist in [docs/realism.md](docs/realism.md).
-- [ ] Cost is estimated per shot and in total, and the total is approved before submit.
-
-If a box fails, the fix stays in the free stage: rewrite, restage, or cut
-the shot. Only a storyboard that passes the whole gate earns paid
-seconds. Log the gate result with the generation log, including any box
-that was waived and why.
-
 ## 中文说明
 
 AI 视频按秒收费。故事没讲清就生成，等于烧钱。导演台把顺序倒过来：
@@ -73,3 +52,26 @@ AI 视频按秒收费。故事没讲清就生成，等于烧钱。导演台把�
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Paid pack hypothesis / 付费包假设（验证中，未开售）
+
+Free forever: this repo — workflow, demo, templates, sample project,
+[free chapter: 分段止损](docs/free-chapter-stop-loss.md),
+[checklist sample](templates/pre-generation-checklist.md),
+[per-second prompt sample](templates/per-second-prompt-sample.md).
+
+Paid pack hypothesis: **$29 one-time** — per-second prompt template library
+（爱情/武侠/科幻/日常 reference-level), full 13-item pre-generation gate,
+character-consistency sheets, segment cost calculator, real failure post-mortems.
+
+Why $29: one wasted 45s generation costs roughly that in points/credits on
+common platforms; the pack pays for itself if it prevents a single whole-film
+redo. Not for sale yet — validating demand first. Star/watch or open an issue
+saying which template type you'd want; that counts as the signal.
+
+免费版永远免费。付费包假设 $29 一次性：逐秒提示词模板库+13项门禁清单+
+角色一致性表+分段成本表+失败复盘。一次整片返工就约这个价，防住一次回本。
+尚未开售，先验证需求——想要哪类模板，开 issue 说一声就是信号。
+
+## Update Dec 13 2026
+Storyboard images per shot, character sheets, pre-generation checklist gate (13 items, red block), 12 beats + 3 hero moments, realism checklist.
