@@ -8,5 +8,5 @@ seat opposite.
 
 ## Shot 2–6
 Follow templates/prompt-pack.md; estimate first:
-6 shots × 10s × ¥0.6 (720P) = ¥36 total on HappyWan-class pricing.
+6 shots × 10s × ~$0.08 (720P) = ~$5 total on HappyWan-class pricing.
 Preview free in demo/index.html before generating any of them.

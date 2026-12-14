@@ -60,18 +60,16 @@ Free forever: this repo — workflow, demo, templates, sample project,
 [checklist sample](templates/pre-generation-checklist.md),
 [per-second prompt sample](templates/per-second-prompt-sample.md).
 
-Paid pack hypothesis: **$29 one-time** — per-second prompt template library
-（爱情/武侠/科幻/日常 reference-level), full 13-item pre-generation gate,
+Paid pack hypothesis: **Vertical Short Production Pack — $12 one-time (USD only)**
+— three editable 9:16 production kits (emotional reversal, one-room mystery,
+light sci-fi), per-second prompt templates, full 13-item pre-generation gate,
 character-consistency sheets, segment cost calculator, real failure post-mortems.
+Not for sale yet — validating demand first. Star/watch or open an issue
+saying which kit you'd want; that counts as the signal.
 
-Why $29: one wasted 45s generation costs roughly that in points/credits on
-common platforms; the pack pays for itself if it prevents a single whole-film
-redo. Not for sale yet — validating demand first. Star/watch or open an issue
-saying which template type you'd want; that counts as the signal.
-
-免费版永远免费。付费包假设 $29 一次性：逐秒提示词模板库+13项门禁清单+
-角色一致性表+分段成本表+失败复盘。一次整片返工就约这个价，防住一次回本。
-尚未开售，先验证需求——想要哪类模板，开 issue 说一声就是信号。
+免费版永远免费。付费包假设《竖屏短片开拍包》$12 一次性（只收美金）：
+三套可编辑竖屏制作包+逐秒模板+13项门禁+角色一致性表+失败复盘。
+尚未开售，先验证需求——想要哪套，开 issue 说一声就是信号。
 
 ## Update Dec 13 2026
 Storyboard images per shot, character sheets, pre-generation checklist gate (13 items, red block), 12 beats + 3 hero moments, realism checklist.

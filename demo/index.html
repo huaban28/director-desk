@@ -17,7 +17,7 @@ button{background:#f0b35e;border:0;padding:10px 18px;border-radius:8px;font-size
 .cost{color:#f0b35e;font-weight:700}
 </style></head><body><div class="stage">
 <h1>🎬 Director Desk 导演台</h1>
-<p>Free low-res walkthrough — ¥0 generation. 免费走通，先看故事讲没讲清。</p>
+<p>Free low-res walkthrough — $0 generation. 免费走通，先看故事讲没讲清。</p>
 <div class="screen" id="screen"><div class="visual" id="visual"></div>
 <div class="sub" id="sub"></div></div>
 <div class="bar"><div class="fill" id="fill"></div></div>
@@ -40,7 +40,7 @@ $("sub").textContent=shots[n].s;$("fill").style.width=((n+1)/shots.length*100)+"
 $("meta").textContent=" "+(n+1)+"/"+shots.length;}
 $("cards").innerHTML=shots.map((x,n)=>`<div class="card"><b>镜${n+1}</b> ${x.d}s<br>${x.v}<br>字幕：${x.s}</div>`).join("");
 const secs=shots.reduce((a,x)=>a+x.d,0);
-$("cost").textContent=`估算：${secs}s × ¥0.6 (720P) = ¥${(secs*0.6).toFixed(0)} · 预览成本 ¥0`;
+$("cost").textContent=`估算：${secs}s × ~$0.08 (720P) = ~$${(secs*0.08).toFixed(2)} · 预览成本 $0`;
 show(0);
 $("play").onclick=()=>{if(timer){clearInterval(timer);timer=null;$("screen").classList.remove("playing");$("play").textContent="▶ 走通预览";return;}
 show(0);$("screen").classList.add("playing");$("play").textContent="⏸ 暂停";
