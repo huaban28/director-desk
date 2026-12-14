@@ -75,3 +75,8 @@ saying which kit you'd want; that counts as the signal.
 Storyboard images per shot, character sheets, pre-generation checklist gate (13 items, red block), 12 beats + 3 hero moments, realism checklist.
 
 - `ledger/` — free loss ledger: points per segment kept/discarded, cost per usable second, 540-point case / 损耗账本
+
+
+## Waitlist
+
+Want launch/update news? [Join the waitlist](https://petalworks.pages.dev/waitlist/?product=director-toolkit&source=github-director-desk) — one welcome email, then only real news. No spam, unsubscribe anytime.
