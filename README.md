@@ -60,14 +60,14 @@ Free forever: this repo — workflow, demo, templates, sample project,
 [checklist sample](templates/pre-generation-checklist.md),
 [per-second prompt sample](templates/per-second-prompt-sample.md).
 
-Paid pack hypothesis: **Vertical Short Production Pack — $12 one-time (USD only)**
+Paid pack hypothesis: **AI Video Director's Toolkit — $15 one-time (USD only), merging Director Desk + ai-video-prompt-pack**
 — three editable 9:16 production kits (emotional reversal, one-room mystery,
 light sci-fi), per-second prompt templates, full 13-item pre-generation gate,
 character-consistency sheets, segment cost calculator, real failure post-mortems.
 Not for sale yet — validating demand first. Star/watch or open an issue
 saying which kit you'd want; that counts as the signal.
 
-免费版永远免费。付费包假设《竖屏短片开拍包》$12 一次性（只收美金）：
+免费版永远免费。付费包假设《AI视频导演工具包》$15 一次性（导演台+提示词包合并）（只收美金）：
 三套可编辑竖屏制作包+逐秒模板+13项门禁+角色一致性表+失败复盘。
 尚未开售，先验证需求——想要哪套，开 issue 说一声就是信号。
 
